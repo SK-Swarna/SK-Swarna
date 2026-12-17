@@ -1,7 +1,11 @@
 <h1 align="center">Hi there, I'm Suraiya Khair Swarna 👋</h1>
 
 <p align="center">
-  <em>Executive, Pricing & Campaign @ Foodi Express Limited &nbsp;|&nbsp; CSE Graduate (AUST) &nbsp;|&nbsp; Data · QA · Automation</em>
+  <strong>Data Analyst</strong> &nbsp;·&nbsp; Market Research &nbsp;·&nbsp; Power BI &nbsp;·&nbsp; Python
+</p>
+
+<p align="center">
+  <em>Executive, Pricing & Campaign @ Foodi Express Limited &nbsp;|&nbsp; CSE Graduate (AUST)</em>
 </p>
 
 <p align="center">
@@ -14,44 +18,89 @@
 
 ## 🙋‍♀️ About Me
 
-I'm a **Computer Science & Engineering graduate** from Ahsanullah University of Science & Technology, currently working in **pricing strategy and campaign management** in the food delivery industry — where I get to combine business thinking with hands-on technical work every day.
+I'm a **Computer Science & Engineering graduate** from Ahsanullah University of Science & Technology, working in the **Pricing & Campaign** department in Bangladesh's food delivery industry.
 
-- 🔭 Currently building **Python ETL pipelines** and **Power BI reports** that turn weekly raw sales exports into decision-ready insights
-- 🧪 Trained in **Software Quality Assurance** — manual testing, test case design, API testing, and bug documentation
-- 🎓 My thesis applied **deep learning (CNN ensembles)** to classify ischemic stroke etiology from whole slide pathology images
-- 🌱 Currently learning **test automation** and sharpening my **DSA & problem-solving** skills
-- 💬 Ask me about manual testing workflows, Excel-to-BI automation, or the food delivery market in Bangladesh
+My work covers the full data workflow: **collecting** market data, **cleaning and standardising** it, **comparing** it with our own platform data, and turning it into **reports, dashboards and recommendations** that my department and management use to make decisions.
 
-## 🛠️ Tech I Work With
+- 🌐 **Market research data collection:** gather publicly listed offer, pricing and restaurant data from food delivery websites with Python
+- 🧹 **Data cleaning:** standardise messy names, remove duplicates and match records across different sources
+- 📊 **Analysis & BI:** benchmark our platform against the market and track campaign performance in Power BI
+- 💬 Ask me about Power BI & DAX, data cleaning in Python/Excel, or the food delivery market in Bangladesh
 
-**Languages & Data**
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-MySQL%20%7C%20MSSQL-4479A1?logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-DAX%20%7C%20Data%20Modeling-F2C811?logo=powerbi&logoColor=black)
+## 🔄 How I Work
 
-**QA & Testing**
+```
+ Collect            Clean               Compare              Report
+ ───────            ─────               ───────              ──────
+ Public web data →  Standardise names → Match with our    →  Power BI dashboards
+ Database exports   Remove duplicates   platform data         & findings for
+ Excel / CSV        Validate fields     Find gaps & trends    management
+```
 
-![Manual Testing](https://img.shields.io/badge/Manual%20Testing-Functional%20%7C%20Regression%20%7C%20UAT-6A1B9A)
-![Postman](https://img.shields.io/badge/API%20Testing-Postman%20%7C%20REST-FF6C37?logo=postman&logoColor=white)
-![SDLC](https://img.shields.io/badge/Process-SDLC%20%2F%20STLC-455A64)
+---
 
-**Tools**
+## 📌 Featured Data Projects
 
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=vscodium&logoColor=white)
-![Git](https://img.shields.io/badge/Git%20%26%20GitHub-181717?logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-UI%2FUX-F24E1E?logo=figma&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel%20%26%20Google%20Sheets-217346?logo=googlesheets&logoColor=white)
+> Work projects are internal, so code and data are not shared here.
 
-## 📌 Featured Projects
+| Project | Summary | Tools |
+|---|---|---|
+| 🏷️ **Market Offer Benchmarking** | Built Python scripts to collect publicly listed restaurant offers and delivery charges, then cleaned and compared them with our own offers | Python · Selenium · Excel |
+| 🗺️ **Restaurant Coverage Analysis** | Compared restaurant lists area by area to find popular restaurants not yet on our platform, supporting onboarding decisions | Python · Excel |
+| 🧹 **Data Cleaning & Standardisation** | Cleaned, de-duplicated and standardised data from different sources so it could be matched and analysed | Python · Pandas · Excel |
+| 📈 **Sales Reporting Pipeline** | Automated a weekly sales report with a Python ETL pipeline and a Power BI data model | Python · ETL · Power BI · DAX |
+| 🔁 **Churn Campaign & Super Foodi Dashboards** | Built a Power BI dashboard to track monthly churn (win-back) campaign results, then extended the same model to track the Super Foodi campaign | Power BI · Power Query · DAX |
+| 📑 **Competitor Analysis** | Prepared a strategic competitor review with clear recommendations for leadership | Business Analysis |
+
+---
+
+## 🎓 Academic Work
 
 | Project | What it is | Skills shown |
 |---|---|---|
-| 🛒 [SauceDemo Manual Testing](https://github.com/SK-Swarna/SauceDemo-Manual-Testing) | End-to-end manual testing of an e-commerce platform — login, cart, checkout, product flows — with full test cases, execution reports, and bug documentation | Test case design · Regression · SDLC/STLC |
-| 📝 [DemoQA Form Testing](https://github.com/SK-Swarna/DemoQA-Form-Manual-Testing) | Manual testing of complex form validation flows with expected vs. actual results and annotated screenshots | UAT · Input validation · Bug reporting |
-| 🧠 Stroke Etiology Classification *(thesis)* | CNN ensemble (DenseNet201 + ResNet50 + EfficientNet-B3) classifying stroke etiology from ~400GB of whole slide pathology images — 79% test accuracy | Deep learning · Data preprocessing · Python |
-| 📊 Sales ETL + Power BI Report *(work)* | Python pipeline that ingests weekly sales exports, validates and de-duplicates data into a star schema, feeding a multi-page Power BI report with 40+ DAX measures | ETL · Data modeling · DAX |
+| 🧠 Stroke Etiology Classification *(BSc thesis)* | CNN ensemble (DenseNet201 + ResNet50 + EfficientNet-B3) classifying stroke etiology from ~400 GB of whole slide pathology images, ~79% test accuracy | Large-scale data preprocessing · Deep learning · Python |
+
+## 🧪 Also: QA & Testing
+
+| Project | What it is | Skills shown |
+|---|---|---|
+| 🛒 [SauceDemo Manual Testing](https://github.com/SK-Swarna/SauceDemo-Manual-Testing) | End-to-end manual testing of an e-commerce site with test cases, execution reports and bug documentation | Test case design · Regression |
+| 📝 [DemoQA Form Testing](https://github.com/SK-Swarna/DemoQA-Form-Manual-Testing) | Form validation testing with expected vs. actual results and screenshots | Validation · Bug reporting |
+
+---
+
+## 🛠️ Tools & Skills
+
+**Most used:** Power BI Desktop and VS Code
+
+![Power BI Desktop](https://img.shields.io/badge/Power%20BI%20Desktop-F2C811?logo=powerbi&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=vscodium&logoColor=white)
+
+**Data & Analysis**
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-PostgreSQL%20%7C%20MySQL%20%7C%20MSSQL-4479A1?logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel%20%26%20Google%20Sheets-217346?logo=googlesheets&logoColor=white)
+
+**BI & Reporting**
+
+![Power BI](https://img.shields.io/badge/Power%20BI-DAX%20%7C%20Power%20Query%20%7C%20Data%20Modeling-F2C811?logo=powerbi&logoColor=black)
+
+**Data Collection & Automation**
+
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white)
+![BeautifulSoup](https://img.shields.io/badge/Web%20Data%20Extraction-BeautifulSoup%20%7C%20Selenium-6A1B9A)
+
+**Other**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Postman](https://img.shields.io/badge/API%20Testing-Postman-FF6C37?logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git%20%26%20GitHub-181717?logo=github&logoColor=white)
+
+---
 
 ## 📈 GitHub Stats
 
@@ -63,5 +112,5 @@ I'm a **Computer Science & Engineering graduate** from Ahsanullah University of 
 ---
 
 <p align="center">
-  <em>💡 "Whether it's testing software or optimising campaigns, I'm driven by solving problems and delivering results that matter."</em>
+  <em>💡 "Good decisions start with clean data. I collect it, clean it, compare it, and make it easy to act on."</em>
 </p>
